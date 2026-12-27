@@ -13,7 +13,7 @@ from pathlib import Path
 from urllib.parse import urljoin
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE = "https://wenzongzhi.github.io/cashsolo-website/"
+BASE = "https://cashsolo.org/"
 REQUIRED = {"en": "", "de": "de/", "fr": "fr/", "ja": "ja/", "zh-Hans": "zh-hans/"}
 
 

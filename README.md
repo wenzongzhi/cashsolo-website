@@ -22,6 +22,6 @@ Open [the local preview](http://127.0.0.1:8080/). Stop the server with Ctrl+C. E
 
 ## Publishing
 
-The configured Pages URL is `https://wenzongzhi.github.io/cashsolo-website/`. The [Pages workflow](.github/workflows/pages.yml) publishes only the verified `dist/` directory from `main`. A maintainer must first select GitHub Actions as the Pages source. Check the deployment result and all five public URLs before announcing availability.
+The configured Pages URL is `https://cashsolo.org/`. The [Pages workflow](.github/workflows/pages.yml) publishes only the verified `dist/` directory from `main`. A maintainer must first select GitHub Actions as the Pages source. Check the deployment result and all five public URLs before announcing availability.
 
 [Apache License 2.0](LICENSE)

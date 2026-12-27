@@ -10,9 +10,9 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile
 
 ROOT = Path(__file__).resolve().parent
-BASE = "https://wenzongzhi.github.io/cashsolo-website/"
+BASE = "https://cashsolo.org/"
 REPO = "https://github.com/wenzongzhi/cashsolo"
-BRANCH = "codex/product-v1"
+BRANCH = "main"
 VERSION = "1.0.0"
 BLOB = f"{REPO}/blob/{BRANCH}"
 LINKS = {
